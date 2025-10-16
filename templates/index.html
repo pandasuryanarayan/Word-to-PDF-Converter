@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Word to PDF Converter</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Word → PDF Converter</h1>
+    <form id="uploadForm">
+      <input type="file" id="fileInput" name="file" accept=".docx" required>
+      <button type="submit">Convert</button>
+    </form>
+    <p id="status"></p>
+    <a id="downloadLink" href="#" style="display:none;" download>Download PDF</a>
+  </div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
